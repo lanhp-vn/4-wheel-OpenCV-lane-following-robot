@@ -1,4 +1,4 @@
-# AutoLaneBot - 4-Wheel Vision-Based Lane Following Robot
+# 4-Wheel Vision-Based Lane Following Robot
 
 An autonomous lane-following robot that uses computer vision and machine learning to navigate roads while detecting traffic signs. Built with Raspberry Pi 4 for vision processing and Arduino UNO for motor control.
 
@@ -28,23 +28,6 @@ The robot uses a differential drive system with 4 wheels, controlled by Arduino 
 - PySerial
 - Arduino IDE
 
-### Installation
-1. Clone the repository:
-```bash
-git clone https://github.com/yourusername/AutoLaneBot.git
-cd AutoLaneBot
-```
-
-2. Install Python dependencies:
-```bash
-pip install -r requirements.txt
-```
-
-3. Upload Arduino code to your Arduino UNO:
-   - Open `Arduino_code/Arduino_code.ino` in Arduino IDE
-   - Upload to your Arduino board
-
-### Usage
 
 #### Main Operation
 ```bash
@@ -80,26 +63,3 @@ AutoLaneBot/
 - **Traffic Sign Recognition**: Machine learning-based sign detection and classification
 - **Obstacle Avoidance**: Ultrasonic sensor integration for safety
 - **Modular Design**: Easy to modify and extend functionality
-- **Open Source**: Full source code available for customization
-
-## Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
-
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## Acknowledgments
-
-- OpenCV community for computer vision tools
-- Arduino community for microcontroller support
-- Raspberry Pi Foundation for the amazing single-board computer
-
-## Contact
-
-For questions or support, please open an issue on GitHub.
-
----
-
-**Note**: This project is designed for educational and research purposes. Please ensure safe operation when testing with real vehicles or in traffic environments.
